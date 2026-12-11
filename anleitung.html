@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#041214">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Watschik installieren</title>
+<meta name="description" content="Kurze Anleitung: So installierst du Watschik auf deinem Android-Handy.">
+<link rel="icon" href="assets/favicon.png">
+<style>
+  :root { --bg: #041214; --surface: #0a1e21; --line: #1c3a3f; --text: #e8f1f0; --dim: #9fb4b2; --faint: #6f8886; --accent: #3fd0c0; --accent-dim: #1e6f68; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: radial-gradient(120% 40% at 50% 0%, rgba(30, 111, 104, .45), transparent 60%), var(--bg); color: var(--text); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding: 24px 20px 40px; }
+  main { max-width: 440px; margin: 0 auto; }
+  h1 { margin: 8px 0 6px; font-size: 26px; letter-spacing: -.5px; }
+  .lead { margin: 0 0 22px; color: var(--dim); font-size: 15px; }
+  ol { margin: 0; padding: 0; list-style: none; counter-reset: s; }
+  li { counter-increment: s; position: relative; margin: 0 0 12px; padding: 14px 16px 14px 54px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); font-size: 15px; }
+  li::before { content: counter(s); position: absolute; left: 14px; top: 13px; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: var(--bg); font-weight: 800; text-align: center; line-height: 28px; }
+  li small { display: block; margin-top: 3px; color: var(--dim); font-size: 13px; }
+  .note { margin: 18px 0 22px; color: var(--faint); font-size: 13px; }
+  .back { display: block; padding: 14px 20px; border-radius: 16px; background: var(--accent); color: var(--bg); text-decoration: none; font-weight: 800; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <h1>So installierst du Watschik</h1>
+  <p class="lead">Watschik kommt nicht aus dem Play Store. Deshalb fragt Android einmal nach, ob dein Browser Apps installieren darf. Das dauert eine halbe Minute.</p>
+  <ol>
+    <li><strong>Datei herunterladen</strong><small>Auf der Startseite „Hier downloaden“ tippen. Falls der Browser fragt, den Download bestätigen.</small></li>
+    <li><strong>Datei öffnen</strong><small>Unten in der Meldung auf „Öffnen“ tippen, oder die Datei „Watschik.apk“ im Ordner „Downloads“ antippen.</small></li>
+    <li><strong>Erlauben</strong><small>Android zeigt „Aus Sicherheitsgründen darf dein Handy keine unbekannten Apps installieren“. Auf „Einstellungen“ tippen und den Schalter „Aus dieser Quelle zulassen“ einschalten (je nach Handy heißt er „Installation unbekannter Apps zulassen“).</small></li>
+    <li><strong>Zurück und installieren</strong><small>Mit der Zurück-Taste zur Installation gehen und „Installieren“ bestätigen. Fragt Google Play Protect nach, auf „Weitere Details“ und dann „Trotzdem installieren“ tippen. Fertig.</small></li>
+  </ol>
+  <p class="note">Die genauen Wörter unterscheiden sich je nach Hersteller und Android-Version. Wenn du es nicht findest: Einstellungen öffnen, nach „unbekannte Apps“ suchen und den Browser, mit dem du heruntergeladen hast, freigeben. Wenn du magst, kannst du den Schalter danach wieder ausschalten. Updates holt Watschik später selbst – dafür fragt Android einmal, ob Watschik Apps installieren darf.</p>
+  <a class="back" href="./">Zurück zum Download</a>
+</main>
+</body>
+</html>
